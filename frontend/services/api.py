@@ -2,6 +2,7 @@ import requests
 
 
 BASE_URL = "https://portfolio-rebalancer-i4qm.onrender.com"
+#"http://127.0.0.1:8000"
 
 
 def extract_portfolio(user_id):
