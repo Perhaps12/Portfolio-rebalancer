@@ -1,4 +1,4 @@
-**Demo Video:** https://youtu.be/2qpBjZ-F7Nc?si=64ml-Fgc6n3h3FvC
+**Demo Video:** https://youtu.be/2qpBjZ-F7Nc
 
 # Stock Portfolio Rebalancer
 
