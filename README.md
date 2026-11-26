@@ -1,3 +1,5 @@
+**Demo Video:** https://youtu.be/2qpBjZ-F7Nc?si=64ml-Fgc6n3h3FvC
+
 # Stock Portfolio Rebalancer
 
 A lightweight portfolio tool for reviewing allocations, testing target rebalances, and asking portfolio-related questions through a specialist agent workflow.
